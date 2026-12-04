@@ -1,7 +1,7 @@
 {
   "app": {
-    "version": "2.5.6.dev.dc7dc4f",
-    "versionCode": 2992,
+    "version": "2.5.6.dev.e0c4409",
+    "versionCode": 2993,
     "extra": {
       "target": 37,
       "min": 26,
@@ -12,8 +12,8 @@
   },
   "flavors": {
     "foss": {
-      "version": "2.5.6.dev.dc7dc4f",
-      "versionCode": 2992,
+      "version": "2.5.6.dev.e0c4409",
+      "versionCode": 2993,
       "extra": {
         "target": 37,
         "min": 26,
@@ -23,8 +23,8 @@
       "link": "https://gh.absinthe.life/github.com/LibChecker/assets/raw/refs/heads/ci/app-release.apk"
     },
     "market": {
-      "version": "2.5.6.dev.dc7dc4f",
-      "versionCode": 2992,
+      "version": "2.5.6.dev.e0c4409",
+      "versionCode": 2993,
       "extra": {
         "target": 37,
         "min": 26,
