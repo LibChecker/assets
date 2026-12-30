@@ -1,35 +1,35 @@
 {
   "app": {
-    "version": "2.5.6.dev.40d77ed",
-    "versionCode": 3132,
+    "version": "2.5.6.dev.0550fd3",
+    "versionCode": 3137,
     "extra": {
       "target": 37,
       "min": 26,
       "compile": 37,
-      "packageSize": 4549994
+      "packageSize": 4570474
     },
     "link": "https://gh.absinthe.life/github.com/LibChecker/assets/raw/refs/heads/ci/app-release.apk"
   },
   "flavors": {
     "foss": {
-      "version": "2.5.6.dev.40d77ed",
-      "versionCode": 3132,
+      "version": "2.5.6.dev.0550fd3",
+      "versionCode": 3137,
       "extra": {
         "target": 37,
         "min": 26,
         "compile": 37,
-        "packageSize": 4549994
+        "packageSize": 4570474
       },
       "link": "https://gh.absinthe.life/github.com/LibChecker/assets/raw/refs/heads/ci/app-release.apk"
     },
     "market": {
-      "version": "2.5.6.dev.40d77ed",
-      "versionCode": 3132,
+      "version": "2.5.6.dev.0550fd3",
+      "versionCode": 3137,
       "extra": {
         "target": 37,
         "min": 26,
         "compile": 37,
-        "packageSize": 5156113
+        "packageSize": 5176593
       },
       "link": "https://gh.absinthe.life/github.com/LibChecker/assets/raw/refs/heads/ci/app-market-release.apk"
     }
